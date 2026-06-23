@@ -1,0 +1,6 @@
+{
+  "name": "Fiscal Rename",
+  "description": "Processamento e padronização automática de arquivos PDF de Notas Fiscais (NFe), com extração via IA (Gemini), renomeação padronizada e correção manual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
